@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنل دستگاه</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="panel">
+
+    <!-- وضعیت -->
+    <div class="status-bar">
+      <span class="dot" id="dot"></span>
+      <span id="status-text">در انتظار داده...</span>
+    </div>
+
+    <!-- سنسورها -->
+    <div class="sensors">
+      <div class="sensor-card">
+        <div class="sensor-label">سنسور ۱</div>
+        <div class="sensor-value" id="val1">—</div>
+        <div class="sensor-unit" id="unit1"></div>
+      </div>
+      <div class="sensor-card">
+        <div class="sensor-label">سنسور ۲</div>
+        <div class="sensor-value" id="val2">—</div>
+        <div class="sensor-unit" id="unit2"></div>
+      </div>
+    </div>
+
+    <!-- دکمه دستور -->
+    <button class="cmd-btn" id="cmd-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+        <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+        <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+        <line x1="6" y1="1" x2="6" y2="4"/>
+        <line x1="10" y1="1" x2="10" y2="4"/>
+        <line x1="14" y1="1" x2="14" y2="4"/>
+      </svg>
+      روشن کردن چراغ
+    </button>
+
+    <!-- لاگ آخرین رویداد -->
+    <div class="log" id="log">—</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
